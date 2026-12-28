@@ -1,12 +1,12 @@
 # PICKLEBOT AI — Website giới thiệu dự án
 
-Website giới thiệu **PICKLEBOT AI** — máy huấn luyện Pickleball đa chế độ ứng dụng trí tuệ nhân tạo, dự án sinh viên liên ngành kỹ thuật – kinh tế tại **Trường Đại học Sư phạm Kỹ thuật Hưng Yên (HYUTE)**.
+Website giới thiệu **PICKLEBOT AI** — máy huấn luyện Pickleball đa chế độ ứng dụng trí tuệ nhân tạo, dự án sinh viên liên ngành kỹ thuật – kinh tế tại **Trường Đại học Công nghệ Kỹ thuật Hưng Yên**.
 
 ## Link website (GitHub Pages)
 
 Sau khi bật GitHub Pages trong phần cài đặt repository, trang web sẽ truy cập tại:
 
-https://hatu2ka6-max.github.io/PICKLEBOT-AI_HYUTE/
+https://hatu2ka6-max.github.io/PICKLEBOT_AI/
 
 ## Cách bật GitHub Pages (chỉ làm 1 lần)
 
