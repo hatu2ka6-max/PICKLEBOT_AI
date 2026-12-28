@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PICKLEBOT AI">
+  <circle cx="32" cy="32" r="32" fill="#09141f"/>
+  <g transform="rotate(-25 32 32)" fill="none" stroke-width="3.6">
+    <ellipse cx="32" cy="27" rx="16.5" ry="6.8" stroke="#ffffff"/>
+    <ellipse cx="32" cy="37" rx="16.5" ry="6.8" stroke="#ff682f"/>
+  </g>
+</svg>

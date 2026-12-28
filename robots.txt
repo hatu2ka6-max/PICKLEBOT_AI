@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hatu2ka6-max.github.io/PICKLEBOT-AI_HYUTE/sitemap.xml
