@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/logo-full.webp" alt="PICKLEBOT AI — Smart Pickleball Machine" width="220">
+</p>
+
 # PICKLEBOT AI — Website giới thiệu dự án
 
 Website giới thiệu **PICKLEBOT AI** — máy huấn luyện Pickleball đa chế độ ứng dụng trí tuệ nhân tạo, dự án sinh viên liên ngành kỹ thuật – kinh tế tại **Trường Đại học Công nghệ Kỹ thuật Hưng Yên**.
@@ -25,9 +29,10 @@ https://hatu2ka6-max.github.io/PICKLEBOT_AI/
 | `styles.css` | Toàn bộ giao diện & responsive CSS (tách riêng để trình duyệt cache) |
 | `app.js` | Logic SPA (13 route), sơ đồ sân SVG, mô phỏng cử chỉ AI, máy tính chi phí B2B, tìm kiếm tiếng Việt không dấu |
 | `assets/*.webp` | 13 ảnh WebP đang sử dụng (đã tách từ file gốc và loại bỏ 11 ảnh thừa ~465 KB) |
+| `assets/logo-horizontal.webp`, `assets/logo-full.webp` | Logo chính thức của dự án (ngang cho header/404 và đầy đủ cho footer/README) |
 | `assets/og-preview.jpg` | Ảnh xem trước khi chia sẻ link lên mạng xã hội (`1200×630`) |
+| `assets/favicon.png`, `assets/favicon-192.png` | Biểu tượng tab trình duyệt và biểu tượng ứng dụng |
 | `assets/apple-touch-icon.png` | Biểu tượng màn hình chính trên iOS/Android (`180×180`) |
-| `favicon.svg` | Biểu tượng tab trình duyệt dạng SVG |
 | `404.html` | Trang báo lỗi 404 đồng bộ nhận diện, dẫn về trang chủ |
 | `.nojekyll` | Tắt xử lý Jekyll trên GitHub Pages để phục vụ file tĩnh trực tiếp |
 | `robots.txt`, `sitemap.xml` | Cấu hình cơ bản hỗ trợ công cụ tìm kiếm |
