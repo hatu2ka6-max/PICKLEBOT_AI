@@ -33,6 +33,7 @@ https://hatu2ka6-max.github.io/PICKLEBOT_AI/
 | `assets/og-preview.jpg` | Ảnh xem trước khi chia sẻ link lên mạng xã hội (`1200×630`) |
 | `assets/favicon.png`, `assets/favicon-192.png` | Biểu tượng tab trình duyệt và biểu tượng ứng dụng |
 | `assets/apple-touch-icon.png` | Biểu tượng màn hình chính trên iOS/Android (`180×180`) |
+| `site.webmanifest` | Cấu hình web app khi thêm website ra màn hình chính điện thoại |
 | `404.html` | Trang báo lỗi 404 đồng bộ nhận diện, dẫn về trang chủ |
 | `.nojekyll` | Tắt xử lý Jekyll trên GitHub Pages để phục vụ file tĩnh trực tiếp |
 | `robots.txt`, `sitemap.xml` | Cấu hình cơ bản hỗ trợ công cụ tìm kiếm |

@@ -1,0 +1,28 @@
+{
+  "name": "PICKLEBOT AI",
+  "short_name": "PICKLEBOT AI",
+  "description": "Máy huấn luyện Pickleball đa chế độ ứng dụng trí tuệ nhân tạo. Dự án sinh viên Trường Đại học Công nghệ Kỹ thuật Hưng Yên.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09141f",
+  "theme_color": "#09141f",
+  "icons": [
+    {
+      "src": "./assets/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
