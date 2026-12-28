@@ -36,7 +36,6 @@ https://hatu2ka6-max.github.io/PICKLEBOT_AI/
 | `404.html` | Trang báo lỗi 404 đồng bộ nhận diện, dẫn về trang chủ |
 | `.nojekyll` | Tắt xử lý Jekyll trên GitHub Pages để phục vụ file tĩnh trực tiếp |
 | `robots.txt`, `sitemap.xml` | Cấu hình cơ bản hỗ trợ công cụ tìm kiếm |
-| `PICKLEBOT_AI_V2_PB01_PB02.html` | Bản gốc đóng gói 1 file duy nhất để chạy offline khi thuyết trình |
 
 ## Chạy thử trên máy
 
