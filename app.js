@@ -323,7 +323,7 @@ document.addEventListener('click', e => {
       'Lệnh minh họa: gọi bóng về Mid-court.',
       'Lệnh minh họa: gọi bóng về Baseline.',
       'Lệnh minh họa: yêu cầu dừng bắn.',
-    ][i] + ' Không có lệnh nào được gửi đến máy.';
+    ][i];
   }
   const a = e.target.closest('[data-article]');
   if (a) {
